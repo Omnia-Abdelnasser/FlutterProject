@@ -14,6 +14,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
+      title: 'Wanderly',
       theme: AppTheme.lightTheme,
       themeMode: ThemeMode.light,
       home: const SplashScreen(),
