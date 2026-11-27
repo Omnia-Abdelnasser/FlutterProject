@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 
 import 'core/theme/app_theme.dart';
+import 'routes/app_routes.dart';
+import 'screens/main_screen.dart';
 import 'screens/splash_screen.dart';
 
 void main() {
@@ -14,10 +16,12 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Wanderly',
       theme: AppTheme.lightTheme,
-      themeMode: ThemeMode.light,
-      home: const SplashScreen(),
+      initialRoute: AppRoutes.main,
+      routes: {
+        AppRoutes.splash: (context) => const SplashScreen(),
+        AppRoutes.main: (context) => const MainScreen(),
+      },
     );
   }
 }
