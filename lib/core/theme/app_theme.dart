@@ -8,7 +8,7 @@ class AppTheme {
     useMaterial3: true,
     brightness: Brightness.light,
 
-    scaffoldBackgroundColor: AppColors.background,
+    scaffoldBackgroundColor: AppColors.white,
 
     colorScheme: const ColorScheme.light(
       primary: AppColors.primary,
@@ -18,7 +18,7 @@ class AppTheme {
 
 
     appBarTheme: const AppBarTheme(
-      backgroundColor: AppColors.background,
+      backgroundColor: AppColors.white,
       foregroundColor: AppColors.primary,
       elevation: 0,
     ),

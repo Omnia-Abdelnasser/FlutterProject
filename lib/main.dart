@@ -4,6 +4,7 @@ import 'core/theme/app_theme.dart';
 import 'routes/app_routes.dart';
 import 'screens/main_screen.dart';
 import 'screens/splash_screen.dart';
+import 'screens/profile_screen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -21,6 +22,7 @@ class MyApp extends StatelessWidget {
       routes: {
         AppRoutes.splash: (context) => const SplashScreen(),
         AppRoutes.main: (context) => const MainScreen(),
+        AppRoutes.profile: (context) => const ProfileScreen(),
       },
     );
   }
