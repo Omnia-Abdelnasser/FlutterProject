@@ -5,6 +5,7 @@ import 'routes/app_routes.dart';
 import 'screens/main_screen.dart';
 import 'screens/splash_screen.dart';
 import 'screens/profile_screen.dart';
+import 'screens/favorites_screen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -23,6 +24,7 @@ class MyApp extends StatelessWidget {
         AppRoutes.splash: (context) => const SplashScreen(),
         AppRoutes.main: (context) => const MainScreen(),
         AppRoutes.profile: (context) => const ProfileScreen(),
+        AppRoutes.favorites: (context) => const FavoritesScreen(),
       },
     );
   }
