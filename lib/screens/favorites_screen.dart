@@ -1,5 +1,5 @@
-
 import 'package:flutter/material.dart';
+
 import '../data/destinations_data.dart';
 import '../core/constants/app_colors.dart';
 
@@ -8,7 +8,6 @@ class FavoritesScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-
     final favoriteDestinations = destinations.take(2).toList();
 
     return SafeArea(
@@ -18,7 +17,6 @@ class FavoritesScreen extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-
             const Text(
               'My Favorites',
               style: TextStyle(
@@ -34,8 +32,7 @@ class FavoritesScreen extends StatelessWidget {
               child: GridView.builder(
                 itemCount: favoriteDestinations.length,
 
-                gridDelegate:
-                    const SliverGridDelegateWithFixedCrossAxisCount(
+                gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
                   crossAxisCount: 2,
                   crossAxisSpacing: 12,
                   mainAxisSpacing: 12,
@@ -43,7 +40,6 @@ class FavoritesScreen extends StatelessWidget {
                 ),
 
                 itemBuilder: (context, index) {
-
                   final destination = favoriteDestinations[index];
 
                   return Card(
@@ -57,7 +53,6 @@ class FavoritesScreen extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-
                         Expanded(
                           child: Image.asset(
                             destination.image,
@@ -71,7 +66,6 @@ class FavoritesScreen extends StatelessWidget {
 
                           child: Column(
                             children: [
-
                               Row(
                                 children: [
                                   Expanded(

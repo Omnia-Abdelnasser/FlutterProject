@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 
 import '../constants/app_colors.dart';
@@ -15,7 +14,6 @@ class AppTheme {
       secondary: AppColors.secondaryText,
       surface: AppColors.white,
     ),
-
 
     appBarTheme: const AppBarTheme(
       backgroundColor: AppColors.white,

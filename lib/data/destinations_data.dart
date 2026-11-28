@@ -10,6 +10,7 @@ const List<Destination> destinations = [
     description:
         'Explore beautiful beaches, green landscapes, and amazing '
         'coastal views in this tropical paradise.',
+    category: 'Beach',
   ),
 
   Destination(
@@ -21,6 +22,7 @@ const List<Destination> destinations = [
     description:
         'Discover famous landmarks, sunny beaches, and the vibrant '
         'city life of beautiful Sydney.',
+    category: 'City',
   ),
 
   Destination(
@@ -32,6 +34,7 @@ const List<Destination> destinations = [
     description:
         'Enjoy beautiful architecture, charming streets, and famous '
         'landmarks in the City of Light.',
+    category: 'City',
   ),
 
   Destination(
@@ -43,5 +46,6 @@ const List<Destination> destinations = [
     description:
         'Explore crystal-clear lagoons, sandy beaches, and stunning '
         'natural views on this tropical island.',
+    category: 'Beach',
   ),
 ];

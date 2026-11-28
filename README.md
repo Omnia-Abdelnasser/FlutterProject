@@ -1,4 +1,4 @@
-# Wanderly 🌍
+## Wanderly 🌍
 
 A simple and modern travel application built with Flutter.
 
