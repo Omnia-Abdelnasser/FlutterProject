@@ -17,17 +17,24 @@ class MainScreen extends StatefulWidget {
 class _MainScreenState extends State<MainScreen> {
   int selectedIndex = 0;
 
-  final List<Widget> pages = const [
-    HomeScreen(),
-    ExploreScreen(),
-    FavoritesScreen(),
-    ProfileScreen(),
-  ];
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: IndexedStack(index: selectedIndex, children: pages),
+      body: IndexedStack(
+        index: selectedIndex,
+        children: [
+          HomeScreen(
+            onExploreTap: () {
+              setState(() {
+                selectedIndex = 1;
+              });
+            },
+          ),
+          const ExploreScreen(),
+          const FavoritesScreen(),
+          const ProfileScreen(),
+        ],
+      ),
 
       bottomNavigationBar: BottomNavigation(
         selectedIndex: selectedIndex,

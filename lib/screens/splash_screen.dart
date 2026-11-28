@@ -97,7 +97,6 @@ class SplashScreen extends StatelessWidget {
                         shape: const StadiumBorder(),
                       ),
                       child: const Row(
-                        mainAxisAlignment: MainAxisAlignment.center,
                         children: [
                           Text(
                             'Get Started',

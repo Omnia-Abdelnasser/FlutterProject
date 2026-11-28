@@ -9,7 +9,7 @@ class FavoritesScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
 
-    final favoriteDestinations = destinations.take(6).toList();
+    final favoriteDestinations = destinations.take(3).toList();
 
     return SafeArea(
       child: Padding(
