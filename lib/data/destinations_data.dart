@@ -1,3 +1,4 @@
+
 import '../models/destination_model.dart';
 
 const List<Destination> destinations = [
@@ -7,6 +8,7 @@ const List<Destination> destinations = [
     country: 'Hawaii, USA',
     image: 'assets/images/Maui.jpeg',
     rating: 4.9,
+    category: 'Beach',
     description:
         'Explore beautiful beaches, green landscapes, and amazing '
         'coastal views in this tropical paradise.',
@@ -18,6 +20,7 @@ const List<Destination> destinations = [
     country: 'Australia',
     image: 'assets/images/Sydney.jpeg',
     rating: 4.8,
+    category: 'City',
     description:
         'Discover famous landmarks, sunny beaches, and the vibrant '
         'city life of beautiful Sydney.',
@@ -29,6 +32,7 @@ const List<Destination> destinations = [
     country: 'France',
     image: 'assets/images/Paris.jpeg',
     rating: 4.9,
+    category: 'City',
     description:
         'Enjoy beautiful architecture, charming streets, and famous '
         'landmarks in the City of Light.',
@@ -40,8 +44,33 @@ const List<Destination> destinations = [
     country: 'Philippines',
     image: 'assets/images/Palawan.jpeg',
     rating: 4.9,
+    category: 'Island',
     description:
         'Explore crystal-clear lagoons, sandy beaches, and stunning '
         'natural views on this tropical island.',
+  ),
+
+  Destination(
+    id: 5,
+    name: 'Bali',
+    country: 'Indonesia',
+    image: 'assets/images/Bali.jpg',
+    rating: 4.9,
+    category: 'Nature',
+    description:
+        'Discover tropical beaches, beautiful rice terraces, and '
+        'peaceful temples in this island paradise.',
+  ),
+
+  Destination(
+    id: 6,
+    name: 'Rome',
+    country: 'Italy',
+    image: 'assets/images/Rome.jpg',
+    rating: 4.8,
+    category: 'Historical',
+    description:
+        'Explore ancient landmarks, historic streets, and beautiful '
+        'architecture in the Eternal City.',
   ),
 ];
