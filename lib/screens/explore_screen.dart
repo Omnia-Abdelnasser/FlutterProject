@@ -27,6 +27,12 @@ class _ExploreScreenState extends State<ExploreScreen> {
           .toList();
     }
 
+  if (selectedCategory == 'Mountains') {
+      return destinations
+          .where((destination) => destination.category == 'Mountain')
+          .toList();
+    }
+
     return destinations
         .where((destination) => destination.category == selectedCategory)
         .toList();

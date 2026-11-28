@@ -8,7 +8,7 @@ const List<Destination> destinations = [
     country: 'Hawaii, USA',
     image: 'assets/images/Maui.jpeg',
     rating: 4.9,
-    category: 'Beach',
+    category: 'Mountain',
     description:
         'Explore beautiful beaches, green landscapes, and amazing '
         'coastal views in this tropical paradise.',
@@ -20,7 +20,7 @@ const List<Destination> destinations = [
     country: 'Australia',
     image: 'assets/images/Sydney.jpeg',
     rating: 4.8,
-    category: 'City',
+    category: 'Beach',
     description:
         'Discover famous landmarks, sunny beaches, and the vibrant '
         'city life of beautiful Sydney.',
@@ -44,7 +44,7 @@ const List<Destination> destinations = [
     country: 'Philippines',
     image: 'assets/images/Palawan.jpeg',
     rating: 4.9,
-    category: 'Island',
+    category: 'Beach',
     description:
         'Explore crystal-clear lagoons, sandy beaches, and stunning '
         'natural views on this tropical island.',
@@ -56,7 +56,7 @@ const List<Destination> destinations = [
     country: 'Indonesia',
     image: 'assets/images/Bali.jpg',
     rating: 4.9,
-    category: 'Nature',
+    category: 'City',
     description:
         'Discover tropical beaches, beautiful rice terraces, and '
         'peaceful temples in this island paradise.',
@@ -68,7 +68,7 @@ const List<Destination> destinations = [
     country: 'Italy',
     image: 'assets/images/Rome.jpg',
     rating: 4.8,
-    category: 'Historical',
+    category: 'Beach',
     description:
         'Explore ancient landmarks, historic streets, and beautiful '
         'architecture in the Eternal City.',
