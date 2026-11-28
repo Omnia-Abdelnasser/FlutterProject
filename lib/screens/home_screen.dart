@@ -43,6 +43,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
   @override
   Widget build(BuildContext context) {
+ feature/home-splash
     final filtered = _places.where((item) {
       final q = _searchQuery.trim().toLowerCase();
       if (q.isEmpty) return true;
@@ -215,5 +216,7 @@ class _HomeScreenState extends State<HomeScreen> {
         ),
       ),
     );
+
+ 
   }
 }

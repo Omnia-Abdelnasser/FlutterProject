@@ -1,5 +1,5 @@
-
 import 'package:flutter/material.dart';
+
 import '../core/constants/app_colors.dart';
 
 class ProfileScreen extends StatelessWidget {
@@ -9,10 +9,7 @@ class ProfileScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return SafeArea(
       child: SingleChildScrollView(
-        padding: const EdgeInsets.symmetric(
-          horizontal: 24,
-          vertical: 32,
-        ),
+        padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 32),
         child: Column(
           children: [
             // Profile Image
@@ -24,10 +21,7 @@ class ProfileScreen extends StatelessWidget {
                   'assets/images/profile.png',
                   fit: BoxFit.cover,
                   errorBuilder: (context, error, stackTrace) {
-                    return const Icon(
-                      Icons.person,
-                      size: 65,
-                    );
+                    return const Icon(Icons.person, size: 65);
                   },
                 ),
               ),
@@ -50,10 +44,7 @@ class ProfileScreen extends StatelessWidget {
             // Email
             const Text(
               'sara@example.com',
-              style: TextStyle(
-                fontSize: 15,
-                color: AppColors.secondaryText,
-              ),
+              style: TextStyle(fontSize: 15, color: AppColors.secondaryText),
             ),
 
             const SizedBox(height: 32),
@@ -91,10 +82,7 @@ class ProfileScreen extends StatelessWidget {
               color: AppColors.white,
               borderRadius: BorderRadius.circular(16),
               child: ListTile(
-                leading: const Icon(
-                  Icons.info_rounded,
-                  color: Colors.blue,
-                ),
+                leading: const Icon(Icons.info_rounded, color: Colors.blue),
                 title: const Text(
                   'About App',
                   style: TextStyle(
@@ -119,10 +107,7 @@ class ProfileScreen extends StatelessWidget {
               color: AppColors.white,
               borderRadius: BorderRadius.circular(16),
               child: ListTile(
-                leading: const Icon(
-                  Icons.settings_rounded,
-                  color: Colors.blue,
-                ),
+                leading: const Icon(Icons.settings_rounded, color: Colors.blue),
                 title: const Text(
                   'Settings',
                   style: TextStyle(
@@ -147,10 +132,7 @@ class ProfileScreen extends StatelessWidget {
               color: AppColors.white,
               borderRadius: BorderRadius.circular(16),
               child: ListTile(
-                leading: const Icon(
-                  Icons.logout_rounded,
-                  color: Colors.red,
-                ),
+                leading: const Icon(Icons.logout_rounded, color: Colors.red),
                 title: const Text(
                   'Log Out',
                   style: TextStyle(

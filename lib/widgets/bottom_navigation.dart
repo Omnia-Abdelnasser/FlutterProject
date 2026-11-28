@@ -1,6 +1,7 @@
-
 import 'package:flutter/material.dart';
+
 import '../core/constants/app_colors.dart';
+
 class BottomNavigation extends StatelessWidget {
   final int selectedIndex;
   final Function(int) onItemTapped;
