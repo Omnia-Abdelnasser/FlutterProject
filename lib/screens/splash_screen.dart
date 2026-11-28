@@ -10,19 +10,17 @@ class SplashScreen extends StatelessWidget {
       body: Stack(
         fit: StackFit.expand,
         children: [
-          // 1. صورة الخلفية
           Image.asset(
             'assets/images/welcome_bg.jpg',
             fit: BoxFit.cover,
             errorBuilder: (context, error, stackTrace) {
-              return Image.network(
-                'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80',
+              return Image.asset(
+                'assets/images/splash.jpg',
                 fit: BoxFit.cover,
               );
             },
           ),
 
-          // 2. طبقة تدرج خفيفة لتحسين وضوح النص والزر
           Container(
             decoration: BoxDecoration(
               gradient: LinearGradient(
@@ -37,7 +35,6 @@ class SplashScreen extends StatelessWidget {
             ),
           ),
 
-          // 3. محتوى الشاشة
           SafeArea(
             child: Padding(
               padding: const EdgeInsets.symmetric(horizontal: 28.0, vertical: 32.0),
@@ -45,7 +42,6 @@ class SplashScreen extends StatelessWidget {
                 children: [
                   const SizedBox(height: 65),
 
-                  // عبارة Travel More مع الميلان والخط المنحني تحتها
                   Transform.rotate(
                     angle: -0.09,
                     child: Column(
@@ -76,7 +72,6 @@ class SplashScreen extends StatelessWidget {
 
                   const Spacer(),
 
-                  // زر Get Started السفلي المرتبط بـ MainScreen
                   SizedBox(
                     width: 225,
                     height: 54,
