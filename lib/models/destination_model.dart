@@ -1,3 +1,4 @@
+
 class Destination {
   final int id;
   final String name;
@@ -17,3 +18,4 @@ class Destination {
     required this.category,
   });
 }
+
